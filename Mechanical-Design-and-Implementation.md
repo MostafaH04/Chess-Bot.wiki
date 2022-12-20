@@ -6,7 +6,6 @@ Figure 1: CAD Design of an Initial Plausible Solution <br/><br/>
 ![image](https://user-images.githubusercontent.com/29396370/208720010-e9078e88-2c28-4809-9434-7094aae57df2.png) <br/>
 Figure 2: CAD Design of the Final Plausible Solution
  
-***
 # Final Design
 The final design as seen in Figure 3 uses a thick plywood base, and the frame of the chess bot consisted of Tetrix aluminum channels secured by masking tape. Several types of tapes were widely used for their ease of removal and adjustability as making secure adjustable mounts proved difficult within the limited period. Having the plywood base allowed the project to be transported easily and reference lines were marked on the board to help secure the frame, belt supports and camera mount. A mix of Tetrix screws and rivets was used to connect the metal channels. Again, masking tape was used whenever typical fasteners could not be used due to dimension differences. The servo electronics were center mounted to allow the latch cartridge to move freely while cable extenders were used to connect the X-axis motor and limit switch. A set of black and white FDM-printed chess pieces was used alongside a light and dark purple board to enable OpenCV detection. Near the end of testing, an umbrella shade was placed over the bot to remove light artifacts that would result in faulty piece detection.  
 
