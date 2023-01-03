@@ -14,7 +14,8 @@ Figure 3: Final Iteration of the Robot, with Wooden Camera Frame and Umbrella Sh
 
 # Gantry System
 The goal of the bot’s gantry system is to move as fast and accurately to indicated positions by the software. This resulted in design ideas that were refined to focus on speed and accuracy.  
-## The robot uses a rack and pinion gear, which allows smooth movement on a single axis and when two rails are used, it gives the piece latching mechanism free movement across a plane; in this case a chess board. However, considering mechanical requirements of speed and accuracy, a rack and pinion would have too much friction and inertia due to the motors being connected directly to the pinion gears. This decrease accuracy and speed and thus a modification of the design was made to use timing belts and pulleys to move the pinion gear along the rack.  
+## Overhead Rack and Pinion Gear
+The robot uses a rack and pinion gear, which allows smooth movement on a single axis and when two rails are used, it gives the piece latching mechanism free movement across a plane; in this case a chess board. However, considering mechanical requirements of speed and accuracy, a rack and pinion would have too much friction and inertia due to the motors being connected directly to the pinion gears. This decrease accuracy and speed and thus a modification of the design was made to use timing belts and pulleys to move the pinion gear along the rack.  
 
 ![image](https://user-images.githubusercontent.com/29396370/210297516-c243bc21-4d2a-4f63-bbfb-b23fbe5f2238.png)<br/>
 Figure 4: Early Concept Sketches of Rack and Pinion Gear Rails. <br/><br/>
