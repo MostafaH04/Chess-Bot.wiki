@@ -2,6 +2,8 @@
 
 [![Chess Bot Demo](https://img.youtube.com/vi/2D1FdVrN6-M/0.jpg)](https://www.youtube.com/watch?v=2D1FdVrN6-M)
 
+[Click me, or the image above, to view chess bot demo!](https://www.youtube.com/watch?v=2D1FdVrN6-M)
+
 ## Introduction
 The game of chess is a board game between two players and is an ancient game of strategy that simulates war between two kingdoms. The chess bot is an automated chess player that was built to train human to play a truly difficult opponent that will make the best possible move 100% of the time. Various chess players often find little challenge against friends and family; therefore, the chess bot provides the most challenging opponent one could play at Stockfish level 15. Instead of merely playing chess online the chess bot allows users to get a traditional feel for the game while practicing playing composed in real one on one matches.
 
